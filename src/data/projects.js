@@ -75,6 +75,18 @@ export const projectsData = [
         previewStart: 7,
         // A 9:16 phone recording: the tile frames it as a phone, the modal plays it upright.
         orientation: "portrait",
+    },
+    {
+        id: 8,
+        title: "calc",
+        description: "Five calculators on one sheet of dark glass: arithmetic, BMI, age, budget and EMI, lit by a working optical bench. A spectral ray tracer splits a pointer-steered beam through a WebGL2 glass prism, and every tool answers its light. React 19, TypeScript, Vite and MUI on a Vitest-tested core, with a ⌘K command palette.",
+        image: "/projects/project8.webp",
+        live: "https://prism-calculators.netlify.app",
+        github: "https://github.com/AaronStark1/calculators",
+        video: "/projects/showcase/calc-showreel.mp4",
+        poster: "/projects/showcase/calc-showreel-poster.jpg",
+        // Skip the title card and the first prism transition: the hover preview opens on the landing hero.
+        previewStart: 2.7,
     }
     // ... rest
 ];
