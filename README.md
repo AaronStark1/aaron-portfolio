@@ -165,7 +165,7 @@ Behind each card's furniture lives a **micro-world**: a flat-vector illustration
 
 <br />
 
-Seven tiles on a 15-column grid, each with its own tone (cream, ochre, ink, brick, cream, ink, ochre) and layout kind (split, wide, half, phone). The phone kind frames a portrait reel as a handset rising off a 4:5 matte, and its showcase plays upright. Screenshots reveal through an animated `clip-path` inset; the first image loads eagerly, the rest lazily. Each tile opens the live site, and its caption carries the Live site and GitHub links.
+Eight tiles on a 15-column grid, each with its own tone (cream, ochre, ink, brick, cream, ink, ochre, brick) and layout kind (split, wide, half, phone). The phone kind frames a portrait reel as a handset rising off a 4:5 matte, and its showcase plays upright. Screenshots reveal through an animated `clip-path` inset; the first image loads eagerly, the rest lazily. Each tile opens the live site, and its caption carries the Live site and GitHub links.
 
 | # | Project | Live | Repo |
 |---|---|---|---|
@@ -176,6 +176,7 @@ Seven tiles on a 15-column grid, each with its own tone (cream, ochre, ink, bric
 | 05 | **Gotta Match 'Em All** · React, NES.css, PokéAPI | [netlify](https://pokemon-gotta-match-em-all.netlify.app/) | [gotta-match-em-all](https://github.com/AaronStark1/gotta-match-em-all) |
 | 06 | **rBuild** · React 19, MUI, json-server, WebGL ink-bleed theme | [vercel](https://resume-builder-react-jsonserver.vercel.app/) | [resume-builder-react-jsonserver](https://github.com/AaronStark1/resume-builder-react-jsonserver) |
 | 07 | **TrailSnack** · on-device EmbeddingGemma, Transformers.js, offline PWA | [render](https://trailsnack.onrender.com) | [trailsnack-hacktoberfest-2026](https://github.com/AaronStark1/trailsnack-hacktoberfest-2026) |
+| 08 | **calc** · React 19, TypeScript, WebGL2 glass prism, spectral ray tracer | [netlify](https://prism-calculators.netlify.app/) | [calculators](https://github.com/AaronStark1/calculators) |
 
 <sub>01 has no public deployment yet, so its tile opens the repository. 03 is a local-first app, so its tile opens the DEV write-up with the recorded demo.</sub>
 
@@ -287,10 +288,10 @@ aaron-portfolio/
 │   │   ├── Navbar.jsx          # layoutId active underline, inverted mobile menu sheet
 │   │   └── ThemeToggle.jsx     # half-filled dot that turns over
 │   ├── context/                # ThemeContext + ThemeProvider (localStorage "theme")
-│   ├── data/                   # projects.js (the five tiles) · achievements.js (credentials) · socials.js (platform tiles) · stack.js (What I work with, with evidence)
+│   ├── data/                   # projects.js (the eight tiles) · achievements.js (credentials) · socials.js (platform tiles) · stack.js (What I work with, with evidence)
 │   ├── pages/                  # Home · About · Projects · Achievements · Contact · NotFound
 │   └── styles/                 # projects.css (tile tones, hover, cursor pill) · achievements.css · socials.css · contact.css · notfound.css · about.css
-├── public/projects/            # project1–5.png
+├── public/projects/            # project1–8 card stills · showcase/ (reels and their posters)
 ├── public/achievements/        # badges/ (official artwork, one per credential) · certificates/ (PNG view + PDF where public)
 ├── public/about/               # bytestrone-logo.webp (the company's published header logo, unaltered)
 ├── docs/                       # portfolio-enhancement-audit.md (animation and polish audit, recommendations only)
