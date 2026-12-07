@@ -10,10 +10,11 @@ import { claimPreview, stopPreviews } from "../lib/showcase";
 import { projectsData } from "../data/projects";
 import "../styles/projects.css";
 
-/* Editorial rhythm for the eight tiles: two asymmetric splits, one full-width
+/* Editorial rhythm for the nine tiles: two asymmetric splits, one full-width
    band with a stacked caption, a side-by-side pair, a split that swings the
-   screenshot back to the left, a tall phone tile for the portrait reel, then a
-   closing split back on the left, so each of the four tones appears twice. */
+   screenshot back to the left, a tall phone tile for the portrait reel, a split
+   back on the left, then a closing split on the right in the opening cream tone,
+   so the list ends the way it began. */
 const LAYOUT = [
   { tone: "cream", kind: "split-right" },
   { tone: "ochre", kind: "split-left" },
@@ -23,6 +24,7 @@ const LAYOUT = [
   { tone: "ink", kind: "split-right" },
   { tone: "ochre", kind: "phone" },
   { tone: "brick", kind: "split-right" },
+  { tone: "cream", kind: "split-left" },
 ];
 
 const ITEM_CLASS = {
