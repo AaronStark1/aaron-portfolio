@@ -87,6 +87,18 @@ export const projectsData = [
         poster: "/projects/showcase/calc-showreel-poster.jpg",
         // Skip the title card and the first prism transition: the hover preview opens on the landing hero.
         previewStart: 2.7,
+    },
+    {
+        id: 9,
+        title: "BlogList",
+        description: "Curated index of engineering essays where readers log, endorse and annotate the writing that outlasts its stack. The landing is a pure-CSS 3D orbit of twelve essay folios moved by spring physics, with drag-to-throw, search and a focus view. React 19 and Vite on an Express, MongoDB and JWT API, in a strict Geometric Dark design system.",
+        image: "/projects/project9.webp",
+        live: "https://bloglist-app-op8x.onrender.com",
+        github: "https://github.com/AaronStark1/bloglist-app",
+        video: "/projects/showcase/bloglist-showreel.mp4",
+        poster: "/projects/showcase/bloglist-showreel-poster.jpg",
+        // Skip the brand mark, kinetic type and index sequence: the hover preview opens as the folios tilt into the 3D orbit.
+        previewStart: 18,
     }
     // ... rest
 ];
